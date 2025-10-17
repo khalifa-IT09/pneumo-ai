@@ -1,0 +1,23 @@
+# Requirements for data_utils.py
+requests>=2.25.1
+scikit-learn>=1.0.0
+wfdb>=4.0.0
+pathlib2>=2.3.6; python_version < "3.4"
+
+# Requirements for augmentations.py
+albumentations>=1.3.0
+opencv-python>=4.5.0
+matplotlib>=3.3.0
+
+# Requirements for model.py
+torch>=1.9.0
+torchvision>=0.10.0
+onnx>=1.12.0
+numpy>=1.21.0
+
+# Requirements for train.py
+scikit-learn>=1.0.0
+Pillow>=8.0.0
+
+# Requirements for inference.py
+matplotlib>=3.3.0
